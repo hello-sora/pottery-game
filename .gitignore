@@ -1,0 +1,13 @@
+# Godot's local cache
+.godot/
+
+# Exported game builds
+/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private design and art notes, kept on this computer only
+/docs/
