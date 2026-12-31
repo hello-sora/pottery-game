@@ -1,0 +1,89 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/studio/clay_prep.gd" id="1"]
+
+[node name="ClayPrep" type="Node2D"]
+script = ExtResource("1")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Title" type="Label" parent="UI"]
+offset_left = 160.0
+offset_top = 40.0
+offset_right = 1760.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0.36, 0.22, 0.16, 1)
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="UI"]
+offset_left = 160.0
+offset_top = 125.0
+offset_right = 1760.0
+offset_bottom = 175.0
+theme_override_colors/font_color = Color(0.36, 0.22, 0.16, 1)
+theme_override_font_sizes/font_size = 34
+horizontal_alignment = 1
+
+[node name="Readout" type="Label" parent="UI"]
+offset_left = 160.0
+offset_top = 185.0
+offset_right = 1760.0
+offset_bottom = 295.0
+theme_override_colors/font_color = Color(0.36, 0.22, 0.16, 1)
+theme_override_font_sizes/font_size = 36
+horizontal_alignment = 1
+
+[node name="AddButton" type="Button" parent="UI"]
+offset_left = 650.0
+offset_top = 970.0
+offset_right = 950.0
+offset_bottom = 1050.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Add clay"
+
+[node name="RemoveButton" type="Button" parent="UI"]
+offset_left = 970.0
+offset_top = 970.0
+offset_right = 1270.0
+offset_bottom = 1050.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Take some off"
+
+[node name="WaterButton" type="Button" parent="UI"]
+offset_left = 650.0
+offset_top = 970.0
+offset_right = 950.0
+offset_bottom = 1050.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Wet the clay"
+
+[node name="WheelButton" type="Button" parent="UI"]
+offset_left = 970.0
+offset_top = 970.0
+offset_right = 1270.0
+offset_bottom = 1050.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Start wheel"
+
+[node name="NextButton" type="Button" parent="UI"]
+offset_left = 1560.0
+offset_top = 970.0
+offset_right = 1860.0
+offset_bottom = 1050.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Next"
+
+[node name="RestartButton" type="Button" parent="UI"]
+offset_left = 60.0
+offset_top = 970.0
+offset_right = 360.0
+offset_bottom = 1050.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Start over"
